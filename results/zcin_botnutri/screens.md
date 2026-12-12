@@ -15,3 +15,7 @@
 <!--
 |--------|--------|--------|
 -->
+
+## Описание проекта
+
+[README.md](https://github.com/ConstRanger/learn-zcin-botnutri/blob/main/README.md)
