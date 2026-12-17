@@ -45,11 +45,6 @@ Telegram-бот, который принимает произвольные фр
 
 [Пример результата](results/zcin_req2crm/screens.md) & [README](results/zcin_req2crm/README.md) 
 
-### Бот нутрициолог
-Проект реализует telegram бота, который запрашивает у пользователя минимальные данные для расчета ежедневной нормы калорий и используя эту информацию может генерировать меню на неделю c помощью ИИ агента. Реализация выполнена на основе no-code платформы-конструктора salebot.pro
-
-[Пример результата](results/zcin_botnutri/screens.md) / [project repository](https://github.com/ConstRanger/learn-zcin-botnutri)
-
 ### OpenClaw агент для обработки обращений клиентов
 
 Агент предназначен для подготовки ответов на поступающие обращения клиентов (по статусу заказов, о наличии товаров), формирования обращений. Также агент может делать отчет по текущим обращениям с разбивкой на категории (по запросу или регулярный).
@@ -57,6 +52,11 @@ Telegram-бот, который принимает произвольные фр
 Задача агента понять суть запроса пользователя, классифицировать его (статус заказа, наличие товара, проблема), найти нужные данные, сформировать ответ для клиента и саммари для оператора/менеджера. Агент ведет лог обращений в виде тикетов с отметками требуется ли последующее участие менеджера или обращение отработано автоматически и закрыто. Работа с источниками данных упрощена, используются предопределенные json файлы для каталога товаров и реесстра заказов, а также база знаний с правилами работы магазина. Возможна работа через telegram.
 
 [Пример результата](results/zc_oc26/screens.md) / [project repository 🔒](https://github.com/ConstRanger/learn-zc-oc26)
+
+### Бот нутрициолог
+Проект реализует telegram бота, который запрашивает у пользователя минимальные данные для расчета ежедневной нормы калорий и используя эту информацию может генерировать меню на неделю c помощью ИИ агента. Реализация выполнена на основе no-code платформы-конструктора salebot.pro
+
+[Пример результата](results/zcin_botnutri/screens.md) / [project repository](https://github.com/ConstRanger/learn-zcin-botnutri)
 
 ### Генератор логотипов
 Проект позволяет сгенерировать логотип для компании, комбинируя в prompt предопределенные стили и описание, вводимое пользователем. Также по результатам первичной генерации можно дополнить описание и перегенерировать изображение.
@@ -77,9 +77,13 @@ Telegram-бот, который принимает произвольные фр
 |--------|--------|--------|
 | [<img src="https://fs-thb01.getcourse.ru/fileservice/file/thumbnail/h/92e5c867eb5ac94755450dfc76002b62.png/s/800x/a/256825/sc/106" height="150">](https://fs-thb01.getcourse.ru/fileservice/file/thumbnail/h/92e5c867eb5ac94755450dfc76002b62.png/s/800x/a/256825/sc/106) | [<img src="https://fs-thb03.getcourse.ru/fileservice/file/thumbnail/h/3d5b3cd1eef2b464510aec2820921be0.png/s/800x/a/256825/sc/217" height="150">](https://fs-thb03.getcourse.ru/fileservice/file/thumbnail/h/3d5b3cd1eef2b464510aec2820921be0.png/s/800x/a/256825/sc/217) | [<img src="https://fs-thb03.getcourse.ru/fileservice/file/thumbnail/h/56f93de90bcd986b1c0690c9c639bdbb.png/s/800x/a/256825/sc/303" height="150">](https://fs-thb03.getcourse.ru/fileservice/file/thumbnail/h/56f93de90bcd986b1c0690c9c639bdbb.png/s/800x/a/256825/sc/303) |
 
-| Интенсив по промпт-инжинирингу. Диплом №21630. | Интенсив по программированию на Python с помощью chatGPT. Диплом №21788. | Интенсив по разработке Telegram-бота-нутрициолога с AI-ассистентом на Salebot. Диплом №34602 | Интенсив по вайбкодингу 3.0. Диплом №37628 |
-|--------|--------|--------|--------|
-| [<img src="https://fs-thb03.getcourse.ru/fileservice/file/thumbnail/h/853d1ba78f35e35100f03ce923192a28.png/s/800x/a/256825/sc/41" height="150">](https://fs-thb03.getcourse.ru/fileservice/file/thumbnail/h/853d1ba78f35e35100f03ce923192a28.png/s/800x/a/256825/sc/41) | [<img src="https://fs-thb02.getcourse.ru/fileservice/file/thumbnail/h/67293ac550bb62d33ec5f7e7b5879fa7.png/s/800x/a/256825/sc/210" height="150">](https://fs-thb02.getcourse.ru/fileservice/file/thumbnail/h/67293ac550bb62d33ec5f7e7b5879fa7.png/s/800x/a/256825/sc/210) |  [<img src="https://fs-thb02.getcourse.ru/fileservice/file/thumbnail/h/02881ad96bf569bc593468f2dfd247f3.png/s/800x/a/256825/sc/167" height="150">](https://fs-thb02.getcourse.ru/fileservice/file/thumbnail/h/02881ad96bf569bc593468f2dfd247f3.png/s/800x/a/256825/sc/167) | [<img src="https://fs-thb03.getcourse.ru/fileservice/file/thumbnail/h/7d0e6b59bea765fdac27e1cb0c24c037.png/s/800x/a/256825/sc/328" height="150">](https://fs-thb03.getcourse.ru/fileservice/file/thumbnail/h/7d0e6b59bea765fdac27e1cb0c24c037.png/s/800x/a/256825/sc/328) |
+| Интенсив по промпт-инжинирингу.<br>Диплом №21630. | Интенсив по программированию<br>на Python с помощью chatGPT.<br>Диплом №21788. | Интенсив Первая ИИ-услуга<br>для бизнеса. Диплом №45259 |
+|--------|--------|--------|
+| [<img src="https://fs-thb03.getcourse.ru/fileservice/file/thumbnail/h/853d1ba78f35e35100f03ce923192a28.png/s/800x/a/256825/sc/41" height="150">](https://fs-thb03.getcourse.ru/fileservice/file/thumbnail/h/853d1ba78f35e35100f03ce923192a28.png/s/800x/a/256825/sc/41) | [<img src="https://fs-thb02.getcourse.ru/fileservice/file/thumbnail/h/67293ac550bb62d33ec5f7e7b5879fa7.png/s/800x/a/256825/sc/210" height="150">](https://fs-thb02.getcourse.ru/fileservice/file/thumbnail/h/67293ac550bb62d33ec5f7e7b5879fa7.png/s/800x/a/256825/sc/210) | [<img src="https://fs-thb02.getcourse.ru/fileservice/file/thumbnail/h/0d42a7dcfe6e4d21715291c695c4b4b8.png/s/800x/a/256825/sc/193" height="150">](https://fs-thb02.getcourse.ru/fileservice/file/thumbnail/h/0d42a7dcfe6e4d21715291c695c4b4b8.png/s/800x/a/256825/sc/193) |
+
+| Интенсив по разработке<br>Telegram-бота нутрициолога<br>с AI-ассистентом на Salebot.<br>Диплом №34602 | Интенсив по вайбкодингу 3.0.<br>Диплом №37628 | |
+|--------|--------|--------|
+| [<img src="https://fs-thb02.getcourse.ru/fileservice/file/thumbnail/h/02881ad96bf569bc593468f2dfd247f3.png/s/800x/a/256825/sc/167" height="150">](https://fs-thb02.getcourse.ru/fileservice/file/thumbnail/h/02881ad96bf569bc593468f2dfd247f3.png/s/800x/a/256825/sc/167) | [<img src="https://fs-thb03.getcourse.ru/fileservice/file/thumbnail/h/7d0e6b59bea765fdac27e1cb0c24c037.png/s/800x/a/256825/sc/328" height="150">](https://fs-thb03.getcourse.ru/fileservice/file/thumbnail/h/7d0e6b59bea765fdac27e1cb0c24c037.png/s/800x/a/256825/sc/328) | |
 
 ℹ️ _Кликните уменьшенное изображение чтобы посмотреть полноразмерный вариант_
 
