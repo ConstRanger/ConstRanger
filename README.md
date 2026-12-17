@@ -36,7 +36,7 @@ Telegram-бот, который принимает произвольные фр
 клиенту и уведомление менеджеру, ловит ошибки отдельным Error Workflow.
 Компания, данные и цифры смоделированы.
 
-**Учебный кейс**: [Кейс](results/zcau-cleaning/case.md) & [Портфолио](results/zcau-cleaning/portfolio.md) & [Скриншоты](results/zcau-cleaning/screens.md)
+**Учебный кейс**: [Кейс](results/zcau-cleaning/case.md) & [Скриншоты](results/zcau-cleaning/screens.md) + [портфолио автоматизатора](results/zcau-cleaning/portfolio.md)
 
 ### Автоматизация приема заявок, интеграция с CRM
 
